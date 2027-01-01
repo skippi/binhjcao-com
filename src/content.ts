@@ -23,31 +23,31 @@ export const projects = [
   {
     name: "vimty",
     href: "https://github.com/skippi/vimty",
-    description: "Vim typing test",
+    description: "Practice Vim motions through interactive typing challenges.",
     icon: "terminal",
     tags: ["Dev Tool", "Vim"],
   },
   {
     name: "osumix",
     href: "https://github.com/skippi/osumix",
-    description: "Audio compiler for osu beatmaps",
+    description: "Audio compiler for osu! beatmaps.",
     icon: "headphones",
-    tags: ["Audio", "Tool"],
+    tags: ["Game Tool", "Audio"],
   },
   {
     name: "vnseg",
     href: "https://github.com/skippi/vnseg",
-    description: "NLP experiment for semantic Vietnamese word parsing",
+    description: "NLP experiment for semantic Vietnamese word parsing.",
     icon: "cube",
-    tags: ["NLP", "Experiment"],
+    tags: ["NLP", "Vietnamese"],
   },
   {
     name: "portfolio",
     href: "https://binhjcao.com/",
     github: "https://github.com/skippi/skippi.github.io",
-    description: "This webpage",
+    description: "This webpage.",
     icon: "layers",
-    tags: ["Web", "Design"],
+    tags: ["Web", "Personal"],
   },
 ];
 
